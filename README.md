@@ -20,11 +20,11 @@
 
 ## 📚 Tech Blog
 [![velog](https://velo-card.profilecard.workers.dev/api?name=awfjol2008&layout=thumbnail&theme=github_dark&hide_tags=true&hide_avatar=true&hide_stats=true&hide_bio=true)](https://velog.io/@awfjol2008)
-
-<br>
-<br>
-
 <!--
+<br>
+<br>
+
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SWARVY/SWARVY/output/pacman-contribution-graph-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SWARVY/SWARVY/output/pacman-contribution-graph.svg">
